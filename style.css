@@ -1,0 +1,67 @@
+body {
+    background-color: #000;
+    color: #00ff00;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+#welcome-screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #001a00 0%, #000 100%);
+}
+
+.hidden { display: none; }
+
+.enter-btn {
+    background: transparent;
+    border: 2px solid #00ff00;
+    color: #00ff00;
+    padding: 15px 30px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #00ff00;
+    transition: 0.3s;
+}
+
+.enter-btn:hover {
+    background: #00ff00;
+    color: #000;
+}
+
+.profile-pic {
+    width: 150px;
+    border-radius: 50%;
+    border: 3px solid #00ff00;
+    margin-top: 20px;
+    box-shadow: 0 0 20px #00ff00;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.box {
+    border: 1px solid #00ff00;
+    padding: 20px;
+    background: rgba(0, 255, 0, 0.05);
+    border-radius: 10px;
+}
+
+.social-links a {
+    color: cyan;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    display: inline-block;
+    padding-bottom: 50px;
+}
+
+.social-links a:hover { color: white; }
